@@ -21,7 +21,7 @@ main {
 }
 .boxes{
     
-    background: rgb(110, 98, 98);
+    background: rgb(127, 129, 222);
     
     display: flex;
     align-items: center;
@@ -60,7 +60,7 @@ main {
 }
 
 .group{
-    background:#4b4040;
+    background:#682bbe;
     padding:50px;
     flex:1;
     display: flex;
@@ -90,5 +90,5 @@ main {
 }
 
 .balls:has(.blue){
-    background:pink;
+    background:rgb(211, 214, 107);
 }
